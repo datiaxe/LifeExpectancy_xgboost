@@ -1,0 +1,8 @@
+py -3.12
+tensorflow>=2.15.0
+xgboost
+scikit-learn
+matplotlib
+keras
+pandas
+geopandas

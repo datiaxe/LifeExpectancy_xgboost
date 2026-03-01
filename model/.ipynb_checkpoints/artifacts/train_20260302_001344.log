@@ -1,0 +1,28 @@
+2026-03-02 00:13:44,230 | INFO | Logging to: artifacts\train_20260302_001344.log
+2026-03-02 00:13:44,230 | INFO | ========== START ==========
+2026-03-02 00:13:44,230 | INFO | Config: {
+  "random_state": 42,
+  "data_path": "../data/Life_Expectancy_Data_new.csv",
+  "split": {
+    "train_years_count": 10,
+    "val_years_count": 2
+  },
+  "train": {
+    "max_rounds": 5000,
+    "early_stopping_rounds": 50,
+    "verbose_eval": 50
+  },
+  "xgb_params": {
+    "objective": "reg:squarederror",
+    "eval_metric": "mae",
+    "eta": 0.05,
+    "max_depth": 6,
+    "min_child_weight": 2,
+    "subsample": 0.6,
+    "colsample_bytree": 0.6,
+    "gamma": 0.0,
+    "alpha": 0.0001,
+    "lambda": 1.0
+  },
+  "output_dir": "artifacts"
+}

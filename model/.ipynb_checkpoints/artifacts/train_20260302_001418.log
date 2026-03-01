@@ -1,0 +1,190 @@
+2026-03-02 00:14:18,377 | INFO | Logging to: artifacts\train_20260302_001418.log
+2026-03-02 00:14:18,377 | INFO | ========== START ==========
+2026-03-02 00:14:18,377 | INFO | Config: {
+  "random_state": 42,
+  "data_path": "C:/Users/Dan/AI_Enigineering/LifeExpectancy_xgboost/data/Life_Expectancy_Data_new.csv",
+  "split": {
+    "train_years_count": 10,
+    "val_years_count": 2
+  },
+  "train": {
+    "max_rounds": 5000,
+    "early_stopping_rounds": 50,
+    "verbose_eval": 50
+  },
+  "xgb_params": {
+    "objective": "reg:squarederror",
+    "eval_metric": "mae",
+    "eta": 0.05,
+    "max_depth": 6,
+    "min_child_weight": 2,
+    "subsample": 0.6,
+    "colsample_bytree": 0.6,
+    "gamma": 0.0,
+    "alpha": 0.0001,
+    "lambda": 1.0
+  },
+  "output_dir": "artifacts"
+}
+2026-03-02 00:14:18,459 | INFO | -------- detalii date lipsa --------
+2026-03-02 00:14:18,460 | INFO | Sunt gasite 81 combinatii 'countries-empty_col' cu date complet lipsa:
+2026-03-02 00:14:18,462 | INFO | 
+                                             Country                    Empty_Column
+                                        Cook Islands                 Adult Mortality
+                                        Cook Islands                         GDP_new
+                                        Cook Islands Income composition of resources
+                                        Cook Islands                 Life expectancy
+                                        Cook Islands                  Population_new
+                                        Cook Islands                       Schooling
+                                       Cote d'Ivoire Income composition of resources
+                                       Cote d'Ivoire                       Schooling
+                                             Czechia Income composition of resources
+                                             Czechia                       Schooling
+               Democratic People's Republic of Korea Income composition of resources
+               Democratic People's Republic of Korea                       Schooling
+               Democratic People's Republic of Korea               Total expenditure
+                    Democratic Republic of the Congo Income composition of resources
+                    Democratic Republic of the Congo                       Schooling
+                                             Denmark                     Hepatitis B
+                                            Dominica                 Adult Mortality
+                                            Dominica                 Life expectancy
+                                             Finland                     Hepatitis B
+                                             Hungary                     Hepatitis B
+                                             Iceland                     Hepatitis B
+                                               Japan                     Hepatitis B
+                                    Marshall Islands                 Adult Mortality
+                                    Marshall Islands Income composition of resources
+                                    Marshall Islands                 Life expectancy
+                                              Monaco                 Adult Mortality
+                                              Monaco                             BMI
+                                              Monaco Income composition of resources
+                                              Monaco                 Life expectancy
+                                              Monaco                       Schooling
+                                              Monaco            thinness  1-19 years
+                                              Monaco              thinness 5-9 years
+                                               Nauru                 Adult Mortality
+                                               Nauru Income composition of resources
+                                               Nauru                 Life expectancy
+                                                Niue                 Adult Mortality
+                                                Niue                         GDP_new
+                                                Niue Income composition of resources
+                                                Niue                 Life expectancy
+                                                Niue                  Population_new
+                                                Niue                       Schooling
+                                              Norway                     Hepatitis B
+                                               Palau                 Adult Mortality
+                                               Palau                         Alcohol
+                                               Palau                 Life expectancy
+                                   Republic of Korea Income composition of resources
+                                   Republic of Korea                       Schooling
+                                 Republic of Moldova Income composition of resources
+                                 Republic of Moldova                       Schooling
+                               Saint Kitts and Nevis                 Adult Mortality
+                               Saint Kitts and Nevis                         GDP_new
+                               Saint Kitts and Nevis                 Life expectancy
+                               Saint Kitts and Nevis                  Population_new
+                                          San Marino                 Adult Mortality
+                                          San Marino                             BMI
+                                          San Marino Income composition of resources
+                                          San Marino                 Life expectancy
+                                          San Marino            thinness  1-19 years
+                                          San Marino              thinness 5-9 years
+                                            Slovenia                     Hepatitis B
+                                             Somalia Income composition of resources
+                                             Somalia                       Schooling
+                                             Somalia               Total expenditure
+                                         South Sudan                         Alcohol
+                                         South Sudan                             BMI
+                                         South Sudan            thinness  1-19 years
+                                         South Sudan              thinness 5-9 years
+                                               Sudan                             BMI
+                                               Sudan            thinness  1-19 years
+                                               Sudan              thinness 5-9 years
+                                         Switzerland                     Hepatitis B
+                                              Tuvalu                 Adult Mortality
+                                              Tuvalu Income composition of resources
+                                              Tuvalu                 Life expectancy
+United Kingdom of Great Britain and Northern Ireland                     Hepatitis B
+United Kingdom of Great Britain and Northern Ireland Income composition of resources
+United Kingdom of Great Britain and Northern Ireland                       Schooling
+                         United Republic of Tanzania Income composition of resources
+                         United Republic of Tanzania                       Schooling
+                            United States of America Income composition of resources
+                            United States of America                       Schooling
+2026-03-02 00:14:18,467 | INFO | ---------------- countries unice afectate ----------------
+2026-03-02 00:14:18,467 | INFO | Numar countries afectate: 30
+2026-03-02 00:14:18,467 | INFO | - Cook Islands
+2026-03-02 00:14:18,467 | INFO | - Cote d'Ivoire
+2026-03-02 00:14:18,467 | INFO | - Czechia
+2026-03-02 00:14:18,467 | INFO | - Democratic People's Republic of Korea
+2026-03-02 00:14:18,467 | INFO | - Democratic Republic of the Congo
+2026-03-02 00:14:18,467 | INFO | - Denmark
+2026-03-02 00:14:18,467 | INFO | - Dominica
+2026-03-02 00:14:18,467 | INFO | - Finland
+2026-03-02 00:14:18,467 | INFO | - Hungary
+2026-03-02 00:14:18,467 | INFO | - Iceland
+2026-03-02 00:14:18,467 | INFO | - Japan
+2026-03-02 00:14:18,467 | INFO | - Marshall Islands
+2026-03-02 00:14:18,467 | INFO | - Monaco
+2026-03-02 00:14:18,467 | INFO | - Nauru
+2026-03-02 00:14:18,467 | INFO | - Niue
+2026-03-02 00:14:18,467 | INFO | - Norway
+2026-03-02 00:14:18,467 | INFO | - Palau
+2026-03-02 00:14:18,467 | INFO | - Republic of Korea
+2026-03-02 00:14:18,467 | INFO | - Republic of Moldova
+2026-03-02 00:14:18,467 | INFO | - Saint Kitts and Nevis
+2026-03-02 00:14:18,468 | INFO | - San Marino
+2026-03-02 00:14:18,468 | INFO | - Slovenia
+2026-03-02 00:14:18,468 | INFO | - Somalia
+2026-03-02 00:14:18,468 | INFO | - South Sudan
+2026-03-02 00:14:18,468 | INFO | - Sudan
+2026-03-02 00:14:18,468 | INFO | - Switzerland
+2026-03-02 00:14:18,468 | INFO | - Tuvalu
+2026-03-02 00:14:18,468 | INFO | - United Kingdom of Great Britain and Northern Ireland
+2026-03-02 00:14:18,468 | INFO | - United Republic of Tanzania
+2026-03-02 00:14:18,468 | INFO | - United States of America
+2026-03-02 00:14:18,468 | INFO | ------------- data cleaned info() ---------------
+2026-03-02 00:14:18,468 | INFO | - numar initial de randuri: 2938
+2026-03-02 00:14:18,468 | INFO | - numar randuri sterse: 330
+2026-03-02 00:14:18,468 | INFO | - numar de randuri ramase: 2608
+2026-03-02 00:14:18,469 | INFO | - numar initial de countries: 193
+2026-03-02 00:14:18,469 | INFO | - numar countries sterse: 30
+2026-03-02 00:14:18,469 | INFO | - numar countries unice ramase: 163
+2026-03-02 00:14:18,485 | INFO | Saved cleaned dataset: artifacts\Cleaned_Life_Expectancy_Data.csv
+2026-03-02 00:14:18,486 | INFO | --------- coloane ramase cu randuri nule dupa curatare ---------
+2026-03-02 00:14:18,486 | INFO | 
+Alcohol              160
+Hepatitis B          361
+Polio                  8
+Total expenditure    164
+Diphtheria             8
+2026-03-02 00:14:18,486 | INFO | Years (all): 2000 ... 2015 | count=16
+2026-03-02 00:14:18,486 | INFO | Train years: 2000 ... 2009 | count=10
+2026-03-02 00:14:18,486 | INFO | Val years:   2010 ... 2011 | count=2
+2026-03-02 00:14:18,486 | INFO | Test years:  2012 ... 2015 | count=4
+2026-03-02 00:14:18,596 | INFO | Saved config: artifacts\xgb_params.json
+2026-03-02 00:14:18,596 | INFO | ================ TRAIN (early stopping on val) ================
+2026-03-02 00:14:18,977 | INFO | ================ BEST (from early stopping) ================
+2026-03-02 00:14:18,977 | INFO | best_score (val mae): 1.352728
+2026-03-02 00:14:18,977 | INFO | best_iteration: 423 (0-indexed)
+2026-03-02 00:14:18,977 | INFO | best_num_round: 424
+2026-03-02 00:14:19,022 | INFO | Saved BEST model: artifacts\xgb_best_model.json
+2026-03-02 00:14:19,022 | INFO | ================ FINAL TRAIN (train+val) ================
+2026-03-02 00:14:19,023 | INFO | Training num_boost_round = 424
+2026-03-02 00:14:19,329 | INFO | Saved FINAL model: artifacts\xgb_final_trainval.json
+2026-03-02 00:14:19,331 | INFO | ---------------- Performanta XGBoost (Config + EarlyStopping) (TEST) ----------------
+2026-03-02 00:14:19,331 | INFO | MAE: 1.46 years
+2026-03-02 00:14:19,331 | INFO | RMSE: 2.17 years
+2026-03-02 00:14:19,331 | INFO | R2: 0.925
+2026-03-02 00:14:19,331 | INFO | Adjusted R2: 0.923
+2026-03-02 00:14:19,332 | INFO | Median AE: 0.95 years
+2026-03-02 00:14:19,332 | INFO | Within ±1 year: 52.0%
+2026-03-02 00:14:19,332 | INFO | Within ±2 years: 75.6%
+2026-03-02 00:14:19,332 | INFO | Max Error (abs): 10.06 years | Portugal | 2014 | Actual=89.00 Pred=78.94 Signed=-10.06
+2026-03-02 00:14:19,335 | INFO | Saved prediction sample: artifacts\test_predictions_sample.csv
+2026-03-02 00:14:19,573 | INFO | Saved plot: artifacts\xgb_pred_vs_real.png
+2026-03-02 00:14:19,707 | INFO | Saved plot: artifacts\xgb_error_boxplot.png
+2026-03-02 00:14:19,708 | INFO | Saved metrics: artifacts\test_metrics.json
+2026-03-02 00:14:19,708 | INFO | ========== DONE ==========
+2026-03-02 00:14:19,708 | INFO | Best model saved at:  artifacts\xgb_best_model.json
+2026-03-02 00:14:19,708 | INFO | Final model saved at: artifacts\xgb_final_trainval.json
